@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/phonebook-selector/static/css/main.f855e6bc.css",
+    "main.js": "/phonebook-selector/static/js/main.d8be2f0b.js",
+    "index.html": "/phonebook-selector/index.html",
+    "main.f855e6bc.css.map": "/phonebook-selector/static/css/main.f855e6bc.css.map",
+    "main.d8be2f0b.js.map": "/phonebook-selector/static/js/main.d8be2f0b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.d8be2f0b.js"
+  ]
+}
